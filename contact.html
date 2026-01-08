@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>संपर्क | कलापिनी संगीत विद्यालय</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+  <h1>कलापिनी संगीत विद्यालय</h1>
+
+  <!-- <a href="#home" class="brand-link">
+  <div class="icon-circle">
+    <i class="fa-solid fa-music"></i>
+  </div>
+
+  <div class="brand-text">
+    <h1>कलापिनी</h1>
+    <p>संगीत विद्यालय</p>
+  </div>
+</a> -->
+
+  <nav>
+    <a href="index.html">मुख्यपृष्ठ</a>
+    <a href="gallery.html">गॅलरी</a>
+    <a href="contact.html">संपर्क</a>
+  </nav>
+</header>
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="section-header">
+      <p class="subtitle">Contact Us</p>
+      <h2 class="title">संपर्क करा</h2>
+      <div class="gold-divider"></div>
+      <p class="description">
+        संगीत शिक्षणाबद्दल अधिक माहितीसाठी आम्हाला संपर्क करा
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Contact Form -->
+      <div class="contact-form fade-in-left" style="animation-delay: 0.3s;">
+        <h3>आपला संदेश पाठवा</h3>
+        <form onsubmit="submitForm(event)">
+          <div class="form-group">
+            <label for="name">आपले नाव *</label>
+            <input type="text" id="name" name="name" placeholder="आपले पूर्ण नाव टाका" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">मोबाईल नंबर *</label>
+            <input type="tel" id="phone" name="phone" placeholder="आपला मोबाईल नंबर टाका" required>
+          </div>
+          <div class="form-group">
+            <label for="message">आपला संदेश *</label>
+            <textarea id="message" name="message" rows="4" placeholder="आपला संदेश लिहा..." required></textarea>
+          </div>
+          <button type="submit" class="btn-main">संदेश पाठवा →</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info fade-in-right" style="animation-delay: 0.5s;">
+        <h3>संपर्क माहिती</h3>
+        <div class="info-cards">
+          <div class="info-card">
+            <span class="icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+            <div>
+              <h4>पत्ता</h4>
+              <p>पंढरपूर, महाराष्ट्र</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+            <div>
+              <h4>मोबाईल</h4>
+              <p><a href="tel:+917875776067">78757 76067</a></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+            <div>
+              <h4>वेळ</h4>
+              <p>सोम - शनि: सकाळी ९ - रात्री ८</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60746.91099949012!2d75.2817669148438!3d17.679296299999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc47b9f55555555%3A0x9e8f5b0c0e0e0e0e!2sPandharpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function submitForm(e) {
+  e.preventDefault();
+  alert("संदेश पाठवला! आम्ही लवकरच आपल्याशी संपर्क करू.");
+  e.target.reset();
+}
+</script>
+
+<!-- GSAP Core -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<!-- ScrollTrigger Plugin -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<!-- Site scripts -->
+<script src="script.js"></script>
+
+<footer>© 2025 कलापिनी संगीत विद्यालय</footer>
+
+</body>
+</html>
