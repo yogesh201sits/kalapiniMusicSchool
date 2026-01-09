@@ -15,7 +15,9 @@ body {
   background: var(--bg);
   color: #2b2b2b;
 }
-
+a{
+  text-decoration: none;
+}
 .contact {
   padding: 70px 8%;
   background: #fff8f0;

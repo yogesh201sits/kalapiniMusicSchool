@@ -181,7 +181,9 @@ body {
 .brand-text {
   display: none;
 }
-
+a{
+  text-decoration: none;
+}
 /* Show text on larger screens */
 @media (min-width: 640px) {
   .brand-text {

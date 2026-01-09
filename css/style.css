@@ -90,7 +90,9 @@ nav a:hover {
   }
   nav a { margin-left: 0; }
 } 
-
+a{
+  text-decoration: none;
+}
 /* HERO */
 .hero {
   height: 90vh;
@@ -649,7 +651,7 @@ footer {
 /* CTA at bottom */
 .cta-container {
   text-align: center;
-  margin-top: 40px;
+  margin-top: 80px;
 }
 
 .btn-main {
