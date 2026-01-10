@@ -281,6 +281,33 @@ footer {
   font-family: 'Poppins', sans-serif;
 }
 
+/* Decorative SVG overlay (subtle strips) */
+.about-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/strips.svg") center/cover no-repeat;
+  opacity: 0.5; /* adjust for subtlety */
+  pointer-events: none;
+  z-index: 0;
+  mix-blend-mode: multiply;
+}
+
+/* Ensure content sits above the overlay */
+.about-container,
+.section-header,
+.about-grid,
+.about-image,
+.about-text {
+  position: relative;
+  z-index: 1;
+}
+
+/* Make corner gradients sit above the overlay */
+.corner-gradient {
+  z-index: 2;
+}
+
 .section-header {
   text-align: center;
   margin-bottom: 50px;
